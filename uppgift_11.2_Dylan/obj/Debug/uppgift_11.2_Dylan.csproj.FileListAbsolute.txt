@@ -1,0 +1,11 @@
+C:\Users\elmba\source\repos\uppgift_11.2_Dylan\uppgift_11.2_Dylan\bin\Debug\uppgift_11.2_Dylan.exe.config
+C:\Users\elmba\source\repos\uppgift_11.2_Dylan\uppgift_11.2_Dylan\bin\Debug\uppgift_11.2_Dylan.exe
+C:\Users\elmba\source\repos\uppgift_11.2_Dylan\uppgift_11.2_Dylan\bin\Debug\uppgift_11.2_Dylan.pdb
+C:\Users\elmba\source\repos\uppgift_11.2_Dylan\uppgift_11.2_Dylan\obj\Debug\uppgift_11.2_Dylan.csproj.AssemblyReference.cache
+C:\Users\elmba\source\repos\uppgift_11.2_Dylan\uppgift_11.2_Dylan\obj\Debug\uppgift_11._2_Dylan.Form1.resources
+C:\Users\elmba\source\repos\uppgift_11.2_Dylan\uppgift_11.2_Dylan\obj\Debug\uppgift_11._2_Dylan.Properties.Resources.resources
+C:\Users\elmba\source\repos\uppgift_11.2_Dylan\uppgift_11.2_Dylan\obj\Debug\uppgift_11.2_Dylan.csproj.GenerateResource.cache
+C:\Users\elmba\source\repos\uppgift_11.2_Dylan\uppgift_11.2_Dylan\obj\Debug\uppgift_11.2_Dylan.csproj.CoreCompileInputs.cache
+C:\Users\elmba\source\repos\uppgift_11.2_Dylan\uppgift_11.2_Dylan\obj\Debug\uppgift_11.2_Dylan.exe
+C:\Users\elmba\source\repos\uppgift_11.2_Dylan\uppgift_11.2_Dylan\obj\Debug\uppgift_11.2_Dylan.pdb
+C:\Users\elmba\source\repos\uppgift_11.2_Dylan\uppgift_11.2_Dylan\obj\Debug\uppgift_11.2_Dylan.exe.config
